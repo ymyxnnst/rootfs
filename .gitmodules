@@ -1,0 +1,3 @@
+[submodule "usr/src"]
+	path = usr/src
+	url = https://github.com/ymyxnnst/src
